@@ -1,0 +1,591 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <http://www.voley-stats.org/ontology#> . # Prefijo para tu ontología (propiedades y clases)
+@prefix rule: <http://www.voley-stats.org/rules/> . # Prefijo para tus instancias de reglas
+
+# Definición de Clases y Propiedades (Ontología simple)
+ex:Rule rdf:type rdfs:Class ;
+    rdfs:label "Regla de Voleibol"@es ;
+    rdfs:comment "Una normativa o principio que rige el juego de voleibol."@es .
+
+ex:category rdf:type rdf:Property ;
+    rdfs:label "categoría"@es ;
+    rdfs:comment "La categoría principal a la que pertenece la regla (ej. 'Reglas de Cancha')."@es .
+
+ex:description rdf:type rdf:Property ;
+    rdfs:label "descripción"@es ;
+    rdfs:comment "La descripción detallada de la regla."@es .
+
+ex:tag rdf:type rdf:Property ;
+    rdfs:label "etiqueta"@es ;
+    rdfs:comment "Una etiqueta clasificatoria para la regla (ej. 'Crítica', 'Estructura')."@es .
+
+ex:ruleId rdf:type rdf:Property ;
+    rdfs:label "ID de Regla"@es ;
+    rdfs:comment "El identificador único de la regla (ej. R001)."@es .
+
+# Reglas Específicas de Voleibol (Instancias)
+
+# 1. Reglas de Cancha y Dimensiones
+rule:R001 rdf:type ex:Rule ;
+    ex:ruleId "R001" ;
+    rdfs:label "Longitud de cancha"@es ;
+    ex:description "18 metros exactos"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R002 rdf:type ex:Rule ;
+    ex:ruleId "R002" ;
+    rdfs:label "Ancho de cancha"@es ;
+    ex:description "9 metros exactos"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R003 rdf:type ex:Rule ;
+    ex:ruleId "R003" ;
+    rdfs:label "Zona de ataque"@es ;
+    ex:description "3 metros desde la línea central"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R004 rdf:type ex:Rule ;
+    ex:ruleId "R004" ;
+    rdfs:label "Zona de saque"@es ;
+    ex:description "Mínimo 8 metros detrás de línea de fondo"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R005 rdf:type ex:Rule ;
+    ex:ruleId "R005" ;
+    rdfs:label "Altura del techo"@es ;
+    ex:description "Mínimo 7 metros en competencias internacionales"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R006 rdf:type ex:Rule ;
+    ex:ruleId "R006" ;
+    rdfs:label "Zona libre lateral"@es ;
+    ex:description "Mínimo 3 metros a cada lado"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R007 rdf:type ex:Rule ;
+    ex:ruleId "R007" ;
+    rdfs:label "Zona libre de fondo"@es ;
+    ex:description "Mínimo 5 metros detrás de línea de fondo"@es ;
+    ex:category "Reglas de Cancha y Dimensiones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R008 rdf:type ex:Rule ;
+    ex:ruleId "R008" ;
+    rdfs:label "Línea central"@es ;
+    ex:description "5 cm de ancho, divide la cancha en dos partes iguales"@es ;
+    ex:category "Líneas de la Cancha"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R009 rdf:type ex:Rule ;
+    ex:ruleId "R009" ;
+    rdfs:label "Línea de ataque"@es ;
+    ex:description "5 cm de ancho, 3 metros de la línea central"@es ;
+    ex:category "Líneas de la Cancha"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R010 rdf:type ex:Rule ;
+    ex:ruleId "R010" ;
+    rdfs:label "Línea de fondo"@es ;
+    ex:description "5 cm de ancho, delimita el área de juego"@es ;
+    ex:category "Líneas de la Cancha"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R011 rdf:type ex:Rule ;
+    ex:ruleId "R011" ;
+    rdfs:label "Líneas laterales"@es ;
+    ex:description "5 cm de ancho, delimitan los lados de la cancha"@es ;
+    ex:category "Líneas de la Cancha"@es ;
+    ex:tag "Estructura"@es .
+
+# 2. Reglas de Red y Equipamiento
+rule:R012 rdf:type ex:Rule ;
+    ex:ruleId "R012" ;
+    rdfs:label "Altura de red masculina"@es ;
+    ex:description "2.43 metros"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R013 rdf:type ex:Rule ;
+    ex:ruleId "R013" ;
+    rdfs:label "Altura de red femenina"@es ;
+    ex:description "2.24 metros"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R014 rdf:type ex:Rule ;
+    ex:ruleId "R014" ;
+    rdfs:label "Ancho de red"@es ;
+    ex:description "1 metro de alto"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R015 rdf:type ex:Rule ;
+    ex:ruleId "R015" ;
+    rdfs:label "Longitud de red"@es ;
+    ex:description "9.50 metros"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R016 rdf:type ex:Rule ;
+    ex:ruleId "R016" ;
+    rdfs:label "Tensión de red"@es ;
+    ex:description "Debe estar tensa sin estar demasiado rígida"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R017 rdf:type ex:Rule ;
+    ex:ruleId "R017" ;
+    rdfs:label "Antenas"@es ;
+    ex:description "1.80 metros de altura, flexibles, marcan el espacio de paso del balón"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R018 rdf:type ex:Rule ;
+    ex:ruleId "R018" ;
+    rdfs:label "Circunferencia del balón"@es ;
+    ex:description "65-67 cm"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R019 rdf:type ex:Rule ;
+    ex:ruleId "R019" ;
+    rdfs:label "Peso del balón"@es ;
+    ex:description "260-280 gramos"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R020 rdf:type ex:Rule ;
+    ex:ruleId "R020" ;
+    rdfs:label "Presión del balón"@es ;
+    ex:description "0.30-0.325 kg/cm²"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R021 rdf:type ex:Rule ;
+    ex:ruleId "R021" ;
+    rdfs:label "Material del balón"@es ;
+    ex:description "Cuero flexible o material sintético similar"@es ;
+    ex:category "Red y Equipamiento"@es ;
+    ex:tag "Estructura"@es .
+
+# 3. Reglas de Juego y Puntuación
+rule:R022 rdf:type ex:Rule ;
+    ex:ruleId "R022" ;
+    rdfs:label "Sistema de puntuación"@es ;
+    ex:description "Rally point system (punto por rally)"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R023 rdf:type ex:Rule ;
+    ex:ruleId "R023" ;
+    rdfs:label "Puntos para ganar set"@es ;
+    ex:description "25 puntos con diferencia mínima de 2"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R024 rdf:type ex:Rule ;
+    ex:ruleId "R024" ;
+    rdfs:label "Set decisivo (5º set)"@es ;
+    ex:description "15 puntos con diferencia mínima de 2"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R025 rdf:type ex:Rule ;
+    ex:ruleId "R025" ;
+    rdfs:label "Sets para ganar partido (Mejor de 5)"@es ;
+    ex:description "El primero en ganar 3 sets"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R026 rdf:type ex:Rule ; # Asignando un nuevo ID para el "mejor de 3"
+    ex:ruleId "R026" ;
+    rdfs:label "Sets para ganar partido (Mejor de 3)"@es ;
+    ex:description "El primero en ganar 2 sets"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R027 rdf:type ex:Rule ;
+    ex:ruleId "R027" ;
+    rdfs:label "Toques por equipo"@es ;
+    ex:description "Máximo 3 toques por equipo para devolver el balón"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+rule:R028 rdf:type ex:Rule ;
+    ex:ruleId "R028" ;
+    rdfs:label "Toque doble"@es ;
+    ex:description "Prohibido que un jugador toque el balón dos veces consecutivas (excepto en el primer toque si son golpes simultáneos)"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+rule:R029 rdf:type ex:Rule ;
+    ex:ruleId "R029" ;
+    rdfs:label "Toque de red"@es ;
+    ex:description "Prohibido tocar la red durante el juego si interfiere con la acción"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+rule:R030 rdf:type ex:Rule ;
+    ex:ruleId "R030" ;
+    rdfs:label "Invasión"@es ;
+    ex:description "Prohibido invadir el campo contrario por debajo de la red si interfiere con el juego"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+rule:R031 rdf:type ex:Rule ;
+    ex:ruleId "R031" ;
+    rdfs:label "Balón fuera"@es ;
+    ex:description "El balón es 'fuera' si cae fuera de las líneas, toca un objeto fuera de la cancha, las antenas, o los postes fuera de las antenas"@es ;
+    ex:category "Juego y Puntuación"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+# 4. Reglas de Saque
+rule:R032 rdf:type ex:Rule ;
+    ex:ruleId "R032" ;
+    rdfs:label "Zona de saque"@es ;
+    ex:description "Detrás de la línea de fondo, dentro de las prolongaciones de las líneas laterales"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R033 rdf:type ex:Rule ;
+    ex:ruleId "R033" ;
+    rdfs:label "Tiempo para sacar"@es ;
+    ex:description "8 segundos desde el silbato del árbitro"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R034 rdf:type ex:Rule ;
+    ex:ruleId "R034" ;
+    rdfs:label "Orden de saque"@es ;
+    ex:description "Debe seguir el orden de rotación establecido al inicio del set"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R035 rdf:type ex:Rule ;
+    ex:ruleId "R035" ;
+    rdfs:label "Falta de saque"@es ;
+    ex:description "Balón que no pasa la red, sale fuera, o no sigue el orden de rotación"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Críticas", "Procedimiento"@es .
+
+rule:R036 rdf:type ex:Rule ;
+    ex:ruleId "R036" ;
+    rdfs:label "Bloqueo de saque"@es ;
+    ex:description "Prohibido bloquear el saque"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R037 rdf:type ex:Rule ;
+    ex:ruleId "R037" ;
+    rdfs:label "Ataque de saque"@es ;
+    ex:description "Prohibido atacar un saque que esté en la zona de ataque y completamente por encima de la red"@es ;
+    ex:category "Saque"@es ;
+    ex:tag "Procedimiento"@es .
+
+# 5. Reglas de Ataque
+rule:R038 rdf:type ex:Rule ;
+    ex:ruleId "R038" ;
+    rdfs:label "Línea de ataque (zagueros)"@es ;
+    ex:description "Jugadores zagueros no pueden atacar por delante de la línea de 3 metros si el balón está completamente por encima de la red"@es ;
+    ex:category "Ataque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R039 rdf:type ex:Rule ;
+    ex:ruleId "R039" ;
+    rdfs:label "Ataque completo"@es ;
+    ex:description "El balón debe estar completamente por encima de la red al momento del golpe de ataque"@es ;
+    ex:category "Ataque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R040 rdf:type ex:Rule ;
+    ex:ruleId "R040" ;
+    rdfs:label "Ataque del líbero"@es ;
+    ex:description "Prohibido que el líbero realice un golpe de ataque si el balón está completamente por encima de la red"@es ;
+    ex:category "Ataque"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R041 rdf:type ex:Rule ;
+    ex:ruleId "R041" ;
+    rdfs:label "Acompañamiento/Retención"@es ;
+    ex:description "Prohibido acompañar o retener el balón durante el golpe de ataque"@es ;
+    ex:category "Ataque"@es ;
+    ex:tag "Procedimiento"@es .
+
+# 6. Reglas de Bloqueo
+rule:R042 rdf:type ex:Rule ;
+    ex:ruleId "R042" ;
+    rdfs:label "Participantes del bloqueo"@es ;
+    ex:description "Solo jugadores delanteros pueden realizar un bloqueo"@es ;
+    ex:category "Bloqueo"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R043 rdf:type ex:Rule ;
+    ex:ruleId "R043" ;
+    rdfs:label "Bloqueo colectivo"@es ;
+    ex:description "Permitido bloqueo de 2 o 3 jugadores"@es ;
+    ex:category "Bloqueo"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R044 rdf:type ex:Rule ;
+    ex:ruleId "R044" ;
+    rdfs:label "Invasión en bloqueo"@es ;
+    ex:description "Permitido invadir el espacio del oponente por encima de la red durante el bloqueo, siempre que no interfiera con el juego del oponente antes de su golpe de ataque"@es ;
+    ex:category "Bloqueo"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R045 rdf:type ex:Rule ;
+    ex:ruleId "R045" ;
+    rdfs:label "Toque después del bloqueo"@es ;
+    ex:description "El toque de bloqueo no cuenta como uno de los tres toques del equipo"@es ;
+    ex:category "Bloqueo"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R046 rdf:type ex:Rule ;
+    ex:ruleId "R046" ;
+    rdfs:label "Bloqueo de zaguero"@es ;
+    ex:description "Prohibido que jugadores zagueros realicen un bloqueo o participen en un bloqueo completado"@es ;
+    ex:category "Bloqueo"@es ;
+    ex:tag "Procedimiento"@es .
+
+# 7. Reglas de Rotación y Posiciones
+rule:R047 rdf:type ex:Rule ;
+    ex:ruleId "R047" ;
+    rdfs:label "Sentido de rotación"@es ;
+    ex:description "Rotación en sentido horario obligatoria después de recuperar el saque"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R048 rdf:type ex:Rule ;
+    ex:ruleId "R048" ;
+    rdfs:label "Momento de rotación"@es ;
+    ex:description "Se realiza cuando el equipo gana el derecho a sacar"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R049 rdf:type ex:Rule ;
+    ex:ruleId "R049" ;
+    rdfs:label "Orden de rotación"@es ;
+    ex:description "Los jugadores deben mantener el orden de rotación inicial durante todo el set"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R050 rdf:type ex:Rule ;
+    ex:ruleId "R050" ;
+    rdfs:label "Posición al saque"@es ;
+    ex:description "Los jugadores deben estar en su posición correcta relativa a sus compañeros al momento del golpe de saque"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R051 rdf:type ex:Rule ;
+    ex:ruleId "R051" ;
+    rdfs:label "Cambio de posición"@es ;
+    ex:description "Los jugadores pueden moverse libremente por su campo una vez que el balón ha sido golpeado en el saque"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R052 rdf:type ex:Rule ;
+    ex:ruleId "R052" ;
+    rdfs:label "Jugador líbero"@es ;
+    ex:description "Puede reemplazar a cualquier jugador zaguero. No puede sacar, bloquear ni atacar si el balón está por encima de la red"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R053 rdf:type ex:Rule ;
+    ex:ruleId "R053" ;
+    rdfs:label "Vestimenta del líbero"@es ;
+    ex:description "Debe usar un uniforme de color diferente y contrastante al resto del equipo"@es ;
+    ex:category "Rotación y Posiciones"@es ;
+    ex:tag "Estructura"@es .
+
+# 8. Reglas de Faltas y Penalizaciones
+rule:R054 rdf:type ex:Rule ;
+    ex:ruleId "R054" ;
+    rdfs:label "Cuatro toques"@es ;
+    ex:description "Falta si el equipo toca el balón 4 veces antes de enviarlo al campo contrario"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Críticas"@es .
+
+rule:R055 rdf:type ex:Rule ;
+    ex:ruleId "R055" ;
+    rdfs:label "Balón retenido/acompañado"@es ;
+    ex:description "Falta si el balón es retenido o acompañado (no golpeado limpiamente)"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Críticas"@es .
+
+rule:R056 rdf:type ex:Rule ;
+    ex:ruleId "R056" ;
+    rdfs:label "Doble golpe"@es ;
+    ex:description "Falta si un jugador golpea el balón dos veces consecutivas (excepto en el primer toque del equipo)"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Críticas"@es .
+
+rule:R057 rdf:type ex:Rule ;
+    ex:ruleId "R057" ;
+    rdfs:label "Balón fuera"@es ;
+    ex:description "Falta si el balón cae fuera de los límites de la cancha"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Críticas"@es .
+
+rule:R058 rdf:type ex:Rule ;
+    ex:ruleId "R058" ;
+    rdfs:label "Invasión de red"@es ;
+    ex:description "Falta si un jugador toca la red o invade el espacio del oponente de forma que interfiera con el juego"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Críticas"@es .
+
+rule:R059 rdf:type ex:Rule ;
+    ex:ruleId "R059" ;
+    rdfs:label "Tarjeta amarilla"@es ;
+    ex:description "Advertencia por conducta incorrecta (ej. protestar, retrasar el juego)"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Disciplinarias"@es .
+
+rule:R060 rdf:type ex:Rule ;
+    ex:ruleId "R060" ;
+    rdfs:label "Tarjeta roja"@es ;
+    ex:description "Penalización de punto y saque para el oponente por conducta grave o segunda amonestación"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Disciplinarias"@es .
+
+rule:R061 rdf:type ex:Rule ;
+    ex:ruleId "R061" ;
+    rdfs:label "Expulsión/Descalificación"@es ;
+    ex:description "Por conducta extremadamente grave"@es ;
+    ex:category "Faltas y Penalizaciones"@es ;
+    ex:tag "Disciplinarias"@es .
+
+# 9. Reglas de Tiempo y Pausas
+rule:R062 rdf:type ex:Rule ;
+    ex:ruleId "R062" ;
+    rdfs:label "Tiempos muertos"@es ;
+    ex:description "2 tiempos muertos de 30 segundos por set para cada equipo"@es ;
+    ex:category "Tiempo y Pausas"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R063 rdf:type ex:Rule ;
+    ex:ruleId "R063" ;
+    rdfs:label "Tiempos técnicos"@es ;
+    ex:description "Pausas automáticas de 60 segundos cuando el equipo líder alcanza los puntos 8 y 16 en los sets 1-4"@es ;
+    ex:category "Tiempo y Pausas"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R064 rdf:type ex:Rule ;
+    ex:ruleId "R064" ;
+    rdfs:label "Tiempo entre sets"@es ;
+    ex:description "3 minutos entre sets"@es ;
+    ex:category "Tiempo y Pausas"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R065 rdf:type ex:Rule ;
+    ex:ruleId "R065" ;
+    rdfs:label "Sustituciones"@es ;
+    ex:description "Máximo 6 sustituciones por set por equipo"@es ;
+    ex:category "Tiempo y Pausas"@es ;
+    ex:tag "Procedimiento"@es .
+
+rule:R066 rdf:type ex:Rule ;
+    ex:ruleId "R066" ;
+    rdfs:label "Momento de sustitución"@es ;
+    ex:description "Solo cuando el balón está fuera de juego"@es ;
+    ex:category "Tiempo y Pausas"@es ;
+    ex:tag "Procedimiento"@es .
+
+# 10. Reglas de Equipos, Jugadores y Oficiales
+rule:R067 rdf:type ex:Rule ;
+    ex:ruleId "R067" ;
+    rdfs:label "Jugadores en cancha"@es ;
+    ex:description "6 jugadores en cancha por equipo al inicio del juego"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R068 rdf:type ex:Rule ;
+    ex:ruleId "R068" ;
+    rdfs:label "Jugadores en planilla"@es ;
+    ex:description "Máximo 12 jugadores (más 2 líberos opcionales) en la planilla oficial"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R069 rdf:type ex:Rule ;
+    ex:ruleId "R069" ;
+    rdfs:label "Uniforme (General)"@es ;
+    ex:description "Todos los jugadores (excepto el líbero) deben usar el mismo uniforme (camiseta, pantalón corto, calcetines). En torneos de alto nivel (nacionales, internacionales), la uniformidad es estrictamente obligatoria."@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R070 rdf:type ex:Rule ;
+    ex:ruleId "R070" ;
+    rdfs:label "Numeración"@es ;
+    ex:description "Números del 1 al 20 en las camisetas"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R071 rdf:type ex:Rule ;
+    ex:ruleId "R071" ;
+    rdfs:label "Capitán"@es ;
+    ex:description "Cada equipo debe tener un capitán identificado"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura"@es .
+
+rule:R072 rdf:type ex:Rule ;
+    ex:ruleId "R072" ;
+    rdfs:label "Joyas y accesorios"@es ;
+    ex:description "Prohibido el uso de joyas, relojes, anillos, aretes o cualquier objeto que pueda causar lesión"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Disciplinarias", "Estructura"@es .
+
+rule:R073 rdf:type ex:Rule ;
+    ex:ruleId "R073" ;
+    rdfs:label "Cabello"@es ;
+    ex:description "Los jugadores con cabello largo deben llevarlo recogido de forma que no interfiera con el juego o la visibilidad del número"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Disciplinarias", "Estructura"@es .
+
+rule:R074 rdf:type ex:Rule ;
+    ex:ruleId "R074" ;
+    rdfs:label "Entrenador"@es ;
+    ex:description "Dirige al equipo desde la banca, solicita tiempos muertos y sustituciones"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R075 rdf:type ex:Rule ;
+    ex:ruleId "R075" ;
+    rdfs:label "Asistente Técnico"@es ;
+    ex:description "Puede asistir al entrenador principal, pero no puede dirigir el equipo en ausencia del entrenador"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R076 rdf:type ex:Rule ;
+    ex:ruleId "R076" ;
+    rdfs:label "Anotador"@es ;
+    ex:description "Registra oficialmente el desarrollo del partido, incluyendo puntos, sustituciones, tiempos muertos y sanciones"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R077 rdf:type ex:Rule ;
+    ex:ruleId "R077" ;
+    rdfs:label "Jueces de Línea"@es ;
+    ex:description "Asisten al árbitro principal en decisiones sobre balones 'dentro/fuera', toques de antena, toques de red en el saque, y toques de balón por parte del equipo receptor en el saque"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R078 rdf:type ex:Rule ;
+    ex:ruleId "R078" ;
+    rdfs:label "Árbitro Principal"@es ;
+    ex:description "Máxima autoridad en el partido. Se sitúa en una silla elevada al lado de la red. Es responsable de dirigir el partido de principio a fin"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
+
+rule:R079 rdf:type ex:Rule ;
+    ex:ruleId "R079" ;
+    rdfs:label "Segundo Árbitro (Árbitro de Red)"@es ;
+    ex:description "Se sitúa de pie en el lado opuesto al árbitro principal, a nivel del suelo o en una plataforma baja. Su función principal es controlar la red (toques de red, invasiones por debajo de la red), la conducta de los jugadores en la red, y asistir al árbitro principal en todas las decisiones"@es ;
+    ex:category "Equipos, Jugadores y Oficiales"@es ;
+    ex:tag "Estructura", "Procedimiento"@es .
